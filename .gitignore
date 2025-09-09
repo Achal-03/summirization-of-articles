@@ -1,0 +1,7 @@
+.env
+.venv/
+venv/
+faiss_store_openai.pkl
+vector_index_1.pklclean-repo/
+*.ipynb_checkpoints/.env
+*.ipynb_checkpoints/
