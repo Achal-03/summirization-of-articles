@@ -1,0 +1,13 @@
+streamlit
+langchain
+faiss-cpu
+transformers
+sentence-transformers
+huggingface-hub
+numpy
+pandas
+matplotlib
+scikit-learn
+torch
+python-dotenv
+requests
